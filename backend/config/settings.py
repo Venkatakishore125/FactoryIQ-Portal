@@ -29,6 +29,7 @@ ALLOWED_HOSTS = [
     "localhost",
     "127.0.0.1",
     "factoryiq-portal-hp6x.onrender.com",
+    "factoryiq-portal-sobn.onrender.com",
 ]
 
 
