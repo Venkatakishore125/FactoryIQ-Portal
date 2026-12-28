@@ -25,7 +25,11 @@ SECRET_KEY = 'sNpanoo4Js5EK_NaN6-DS-N-7le2xFhDQkQ6jlWlHeAJA7ybCZAvPR7ni0Lks9Eq9i
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "factoryiq-portal-hp6x.onrender.com",
+]
 
 
 # Application definition
