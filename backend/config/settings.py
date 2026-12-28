@@ -142,6 +142,7 @@ MAILERS = {
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "https://factoryiq-portal-frontend.onrender.com",
 ]
 
 REST_FRAMEWORK = {
